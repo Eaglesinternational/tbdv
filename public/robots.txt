@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /parent/
+Disallow: /teacher/
+Disallow: /student/
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /contract
+Disallow: /notifications
+Disallow: /messages
+Disallow: /ai-assistant
+
+Sitemap: {{ config('app.url') }}/sitemap.xml
